@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "FdatLVaX3EU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\vlad2\\RiderProjects\\FrontEND\\FrontEND\\FrontEND.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vlad2\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.1\\microsoft.aspnetcore.app.internal.assets.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
